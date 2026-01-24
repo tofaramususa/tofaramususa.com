@@ -22,46 +22,60 @@ export default function Home() {
       <h3>About Me</h3>
 
       <p>
-        Hi, I&apos;m <strong>Tofara</strong> — a software engineer and AI systems builder from <strong>Harare, Zimbabwe</strong>, based between <strong>Dubai and Abu Dhabi</strong>. I&apos;m passionate about the intersection of <strong>artificial intelligence</strong>, <strong>full-stack development</strong>, and <strong>infrastructure engineering</strong> — building production-grade systems that scale, adapt, and solve real-world problems.
+        Hi, I&apos;m <strong>Tofara</strong> — a software engineer raised in <strong>Harare, Zimbabwe</strong>, now based between <strong>Dubai and Abu Dhabi</strong>. I really enjoy building software, and outside of work, I spend most of my time experimenting with AI and new technologies.
       </p>
 
       <p>
-        I&apos;m passionate about transforming ideas into reliable, intelligent systems. I&apos;ve worked across the full stack — from designing APIs and scalable architectures to developing <strong>agentic AI workflows</strong> that automate complex reasoning tasks. My work combines <strong>deep technical problem-solving</strong> with <strong>product intuition</strong> — every line of code is written with performance, maintainability, and real-world impact in mind.
+        My job and career have required me to get great at <strong>AI</strong>, <strong>full-stack development</strong>, and <strong>infrastructure engineering</strong> — building production-grade systems that scale, adapt, and solve real-world problems. I&apos;ve worked across the full stack, from designing APIs and scalable architectures to developing <strong>agentic AI workflows</strong> that automate complex reasoning tasks.
+      </p>
+
+      <p>
+        I&apos;m all about the quality behind software — transforming ideas into reliable, intelligent systems. My work combines <strong>deep technical problem-solving</strong> with <strong>product mindset</strong> — performance, maintainability, and real-world impact.
       </p>
 
       <h3>What I Do</h3>
 
       <p>
-        I currently work as a <strong>Software Engineer</strong> at a US-based AI startup, building production-grade agentic systems and LLM-powered microservices. My work spans the full AI engineering stack:
+        I&apos;ve been engineering at fast-moving, high-tech startups, and I currently work as a <strong>Software Engineer</strong> at <strong><a href="https://mercanis.com/" target="_blank">Mercanis</a></strong>, a German AI startup that raised <strong>$30M in Series A</strong> (2025).
+      </p>
+
+      <p>
+        My full AI engineering stack:
       </p>
 
       <ul>
         <li>
-          <strong>Using Claude Code, Cursor, and GitHub Copilot</strong> to build features with AI-first development practices — accelerating implementation through AI pair programming, exploring architectural patterns with LLM reasoning, and transforming requirements into production-ready code.
+          <strong>Architecting agentic AI systems and event-driven microservices</strong> — designing multi-agent workflows with LangGraph and custom agent frameworks for autonomous reasoning, tool orchestration, and state management across distributed systems. Building production backend services with Node.js, NestJS, TypeScript, and FastAPI on AWS infrastructure.
         </li>
         <li>
-          <strong>Architecting agentic AI systems</strong> with LangGraph, CrewAI, and custom agent frameworks — designing multi-agent workflows for autonomous reasoning, tool orchestration, and state management across distributed systems.
+          <strong>Integrating LLM APIs and building AI-native applications</strong> — working with OpenAI, Anthropic (Claude), Hugging Face Transformers, and Perplexity to build production systems with multi-model orchestration, streaming responses, function calling, and Model Context Protocol (MCP) integrations.
         </li>
         <li>
-          <strong>Integrating LLM APIs and SDKs</strong> including OpenAI, Anthropic (Claude), Hugging Face Transformers, and Perplexity — building production applications with multi-model orchestration, streaming responses, function calling, and context management across different LLM providers.
+          <strong>Building full-stack web applications</strong> — developing real-time AI dashboards and interactive agent interfaces using TypeScript, Next.js, React, and Tailwind CSS. Implementing REST APIs with PostgreSQL, MongoDB, and Redis for data persistence and caching.
         </li>
         <li>
-          <strong>Building Python microservices and REST APIs</strong> with FastAPI, PostgreSQL, MongoDB, and Redis — implementing TDD, asynchronous processing, and Model Context Protocol (MCP) integrations for LLM-native applications.
-        </li>
-        <li>
-          <strong>Developing production frontends</strong> using TypeScript, Next.js, and React — building real-time AI dashboards, streaming LLM responses, and interactive agent interfaces with Tailwind CSS and shadcn/ui.
-        </li>
-        <li>
-          <strong>Implementing observability and infrastructure</strong> with Docker and Kubernetes — deploying containerized services with CI/CD pipelines via GitHub Actions and monitoring production LLM systems.
-        </li>
-        <li>
-          <strong>Collaborating across engineering and product</strong> to translate AI research into scalable systems, working directly with founders to architect technical solutions aligned with product vision.
+          <strong>Implementing infrastructure and observability at scale</strong> — deploying containerized services with Docker and Kubernetes, building CI/CD pipelines via GitHub Actions, and monitoring production LLM systems with event streaming and asynchronous processing.
         </li>
       </ul>
 
       <p>
-        My approach is <strong>full-stack and holistic</strong> — I care about every layer, from the database schema to the user experience, and the intelligence that connects them.
+        At my core, I&apos;m a <strong><a href="https://teachyourselfcs.com/" target="_blank">Type 1 engineer</a></strong> — deep engineering fundamentals, able to learn what&apos;s needed to get the job done well. I care about every layer, from the database schema to the user experience, and the intelligence that connects them.
       </p>
+
+      <h3>Ventures & Side Projects</h3>
+
+      <p>
+        Outside work, I&apos;m building:
+      </p>
+
+      <ul>
+        <li>
+          <strong><a href="https://www.sylabl.co/cambridge/search" target="_blank">Sylabl</a></strong> — hybrid search platform for Cambridge past papers using LLM embeddings + pgvector. 16,000+ papers indexed, 82 students on day one. Built to solve the broken-link mess I dealt with during my Cambridge exams.
+        </li>
+        <li>
+          <strong><a href="https://www.tlabs.build/" target="_blank">TLabs</a></strong> — AI-first software studio transforming how companies operate through intelligent automation and scalable system design.
+        </li>
+      </ul>
 
       <h3>Technical Expertise</h3>
 
@@ -80,7 +94,7 @@ export default function Home() {
           <strong>LLM APIs & SDKs:</strong> OpenAI, Anthropic (Claude), Hugging Face Transformers, Perplexity, Groq, and Cohere
         </li>
         <li>
-          <strong>Frameworks & Testing:</strong> FastAPI, Next.js, React, LangGraph, CrewAI, pytest, Jest
+          <strong>Frameworks & Testing:</strong> FastAPI, Next.js, NestJS, React, LangGraph, CrewAI, pytest, Jest
         </li>
         <li>
           <strong>Infrastructure & Cloud:</strong> Docker, Kubernetes, AWS, Cloudflare Workers, Redis, RabbitMQ, PostgreSQL, MongoDB, GitHub Actions, Prometheus, Grafana
@@ -107,7 +121,7 @@ export default function Home() {
       <h3>Work & Collaboration</h3>
 
       <p>
-        Beyond the technical layer, I bring <strong>strong communication and teamwork</strong>. I&apos;ve worked in remote, multicultural teams spanning the US, UAE, and Africa — coordinating across time zones, aligning business priorities with technical execution, and delivering consistently.
+        Beyond the technical layer, I bring <strong>strong communication and teamwork</strong>. I&apos;ve worked in remote, multicultural teams spanning the US, Europe, UAE, and Africa — coordinating across time zones, aligning business priorities with technical execution, and delivering consistently.
       </p>
 
       <p>
@@ -140,21 +154,6 @@ export default function Home() {
       <p>
         These experiences trained me to think algorithmically, debug deeply, and approach problems with both creativity and rigor.
       </p>
-
-      <h3>Ventures & Side Projects</h3>
-
-      <p>
-        Outside work, I&apos;m building:
-      </p>
-
-      <ul>
-        <li>
-          <strong>claireAI</strong> — a WhatsApp-based AI assistant designed as a virtual employee for small businesses, automating communication, scheduling, and lead management through conversational AI.
-        </li>
-        <li>
-          <strong>Horizon</strong> — a software studio focused on developing high-quality web infrastructure and AI integrations across Southern Africa.
-        </li>
-      </ul>
 
       <h3>Vision & Craft</h3>
 
