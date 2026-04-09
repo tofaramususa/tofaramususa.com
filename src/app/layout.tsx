@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://tofaramususa.me"),
   title: "Tofara Mususa | Software Engineer",
   description:
-    "l am Software Engineer from Harare, Zimbabwe based in Abu Dhabi, UAE",
+    "I am a Software Engineer from Harare, Zimbabwe based in Abu Dhabi, UAE",
   icons: {
     icon: [
       {
@@ -23,7 +23,6 @@ export const metadata: Metadata = {
   },
 };
 
-//an interface describes the structure of an object.
 interface RootLayoutProps {
   children: ReactNode;
 }
@@ -47,6 +46,7 @@ const Footer = () => {
       <a
         href="https://www.linkedin.com/in/tofaramususa"
         target="_blank"
+        rel="noopener noreferrer"
         className="flex items-center gap-2 text-muted-foreground transition-all hover:text-foreground"
       >
         <span className="text-muted-foreground text-md">

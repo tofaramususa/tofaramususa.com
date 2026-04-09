@@ -1,12 +1,6 @@
 import * as React from "react";
 
-import Head from "next/head";
-import { type ClassValue, clsx } from "clsx";
-import { twMerge } from "tailwind-merge";
-
-export function cn(...inputs: ClassValue[]) {
-  return twMerge(clsx(inputs));
-}
+import { cn } from "@/lib/utils";
 
 type LayoutProps = {
   children: React.ReactNode;
@@ -19,14 +13,10 @@ const Layout = ({ children, className }: LayoutProps) => {
       lang="en"
       suppressHydrationWarning
       className={cn(
-        "no-scrollbar scroll-smooth antialised focus:scroll-auto",
+        "no-scrollbar scroll-smooth antialiased focus:scroll-auto",
         className
       )}
     >
-      <Head>
-        <link rel="icon" href="/favicon.ico" sizes="any" />
-      </Head>
-
       {children}
     </html>
   );
