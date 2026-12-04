@@ -11,11 +11,6 @@ export const metadata: Metadata = {
 // Add a project: append to this list. `url` is optional.
 const projects: { name: string; url?: string; status?: string; description: string }[] = [
   {
-    name: "pgwarden",
-    status: "in progress",
-    description: "A Postgres query gateway written in TypeScript. Design write-up coming soon on the blog.",
-  },
-  {
     name: "12-factor-agents (contributor)",
     url: "https://github.com/humanlayer/12-factor-agents",
     description: "Principles for building reliable LLM-powered software that holds up in production.",

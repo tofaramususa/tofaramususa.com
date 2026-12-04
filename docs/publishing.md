@@ -32,7 +32,7 @@ Publishing automatically updates `/rss.xml`, `/sitemap.xml`, `/llms.txt`, the ho
 3. **daily.dev**: share to 1–3 relevant Squads.
 4. **X**: a short thread (key idea, a code screenshot) linking to your site, not to DEV.
 5. **Best posts only**:
-   - Hacker News as a normal link. Use Show HN only for something people can run (e.g. pgwarden).
+   - Hacker News as a normal link. Use Show HN only for something people can run (a tool or library you built).
    - Lobsters once invited. Keep self-promotion under a quarter of your activity; no self-promo in your first 70 days.
    - One relevant subreddit. Read its rules first.
 6. **Newsletter**: send the post to your Buttondown list (paste the intro and link).
@@ -42,7 +42,7 @@ Publishing automatically updates `/rss.xml`, `/sitemap.xml`, `/llms.txt`, the ho
 
 | Topic | Where |
 | --- | --- |
-| Postgres / pgwarden | HN, Lobsters (`databases`), r/PostgreSQL, daily.dev database Squads |
+| Postgres | HN, Lobsters (`databases`), r/PostgreSQL, daily.dev database Squads |
 | NestJS / TypeScript / event sourcing | DEV (#node #typescript #architecture), daily.dev Node.js Squad, r/node |
 | LangGraph / agents / AI evals | X, DEV #ai, daily.dev GenAI Squads, r/LangChain, HN for rigorous eval write-ups |
 
