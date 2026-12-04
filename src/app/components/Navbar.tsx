@@ -1,5 +1,11 @@
 import Link from "next/link";
 
+const links = [
+  { href: "/posts", label: "Posts" },
+  { href: "/projects", label: "Projects" },
+  { href: "/hire", label: "Hire" },
+];
+
 export const Navbar = () => {
   return (
     <nav className="mx-auto mt-12 mb-8 max-w-xl fade-in md:mt-16">
@@ -13,6 +19,13 @@ export const Navbar = () => {
               TOFARA MUSUSA
             </div>
           </Link>
+          <div className="mt-4 flex gap-6 font-['Departure_Mono'] text-sm text-smoke">
+            {links.map((l) => (
+              <Link key={l.href} href={l.href} className="hover:text-blue transition-colors">
+                {l.label}
+              </Link>
+            ))}
+          </div>
         </div>
       </div>
     </nav>

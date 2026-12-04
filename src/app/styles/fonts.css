@@ -15,7 +15,7 @@
 }
 @font-face {
   font-family: "New York Large";
-  src: url("/assets/NewYorkLarge-Italic.otf") format("opentype");
+  src: url("/assets/NewYorkLarge-RegularItalic.otf") format("opentype");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
@@ -31,6 +31,6 @@
 /* Departure Mono */
 @font-face {
   font-family: "Departure Mono";
-  src: url("/assets/DepartureMono-Regular.otf") format("opentype");
+  src: url("/assets/DepartureMono-Regular.woff2") format("woff2"), url("/assets/DepartureMono-Regular.otf") format("opentype");
   font-display: swap;
 }
