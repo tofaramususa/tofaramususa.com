@@ -1,17 +1,42 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+
+import { formatDate, getAllPosts } from "@/lib/posts";
+import { rssAlternate, site } from "@/lib/site";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/", ...rssAlternate },
+};
+
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: site.name,
+  url: site.url,
+  jobTitle: "Software Engineer",
+  sameAs: Object.values(site.socials).filter(Boolean),
+};
+
 export default function Home() {
+  const latest = getAllPosts().slice(0, 3);
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+      />
       <h1 className="text-center mx-auto w-full bg-ash py-2 bold-header header-title">
         <strong>A.I • FULL-STACK</strong>
       </h1>
 
       <p className="text-center !mt-6 text-lg font-semibold">
-        <a href="https://www.linkedin.com/in/tofara-mususa" target="_blank" rel="noopener noreferrer" className="underline">
+        <a href={site.socials.linkedin} target="_blank" rel="noopener noreferrer" className="underline">
           LinkedIn
         </a>
         {" • "}
         <a
-          href="https://github.com/tofaramususa"
+          href={site.socials.github}
           target="_blank"
           rel="noopener noreferrer"
           className="underline"
@@ -19,6 +44,23 @@ export default function Home() {
           GitHub
         </a>
       </p>
+
+      {latest.length > 0 && (
+        <>
+          <h3>Latest Writing</h3>
+          <ul>
+            {latest.map((post) => (
+              <li key={post.slug}>
+                <Link href={`/posts/${post.slug}`}>{post.title}</Link>{" "}
+                <span className="text-sm text-smoke font-['Departure_Mono']">{formatDate(post.date)}</span>
+              </li>
+            ))}
+          </ul>
+          <p>
+            <Link href="/posts">All posts →</Link>
+          </p>
+        </>
+      )}
 
       <h3>About Me</h3>
 
@@ -178,7 +220,7 @@ export default function Home() {
           email
         </a>{" "}
         or connect with me on{" "}
-        <a href="https://www.linkedin.com/in/tofara-mususa" target="_blank" rel="noopener noreferrer">
+        <a href={site.socials.linkedin} target="_blank" rel="noopener noreferrer">
           LinkedIn
         </a>
         .

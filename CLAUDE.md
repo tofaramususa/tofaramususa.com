@@ -8,7 +8,7 @@ Personal portfolio website for Tofara Mususa built with Next.js 15, TypeScript, 
 
 ## Tech Stack
 
-- **Framework**: Next.js 15.5.7 (App Router)
+- **Framework**: Next.js 15.5.9 (App Router)
 - **Language**: TypeScript (strict mode enabled)
 - **Styling**: Tailwind CSS with custom prose utilities and @tailwindcss/typography
 - **UI Components**: shadcn/ui (default style)
@@ -48,12 +48,18 @@ src/app/              # Next.js App Router pages
 
 components/           # Shared components
   ├── craft.tsx       # Layout wrapper components (Layout, Main) with prose styling
-  ├── pageLinks.tsx   # Navigation utilities
-  └── ui/             # shadcn/ui components
+  └── NewsletterForm.tsx # Buttondown form (hidden until username set)
 
 lib/                  # Utilities
-  ├── data.ts         # Site navigation data
+  ├── site.ts         # Site config: URL, socials, Buttondown username
+  ├── posts.ts        # Reads content/posts/*.md (gray-matter), drafts dev-only
+  ├── markdown.ts     # unified pipeline: GFM, heading anchors, Shiki highlighting
+  ├── og.tsx          # Shared next/og share-image layout
   └── utils.ts        # Tailwind utility functions (cn)
+
+content/posts/        # Blog posts as Markdown with frontmatter
+scripts/new-post.mjs  # `pnpm new-post "Title"` scaffolds a draft
+docs/publishing.md    # Per-post publishing and cross-posting checklist
 ```
 
 ### Key Components
@@ -113,8 +119,10 @@ Media queries at 767px (mobile) and 1115px (tablet):
 
 ## Notes
 
-- Content is hardcoded in `page.tsx` - update directly for bio changes
-- Navigation links defined in `lib/data.ts` (Work, Resume, Contact, Posts) but these routes are not implemented yet
-- `components/pageLinks.tsx` exports a Pages component that displays navigation links from `lib/data.ts`, but this component is not currently used in the site
+- Home content is hardcoded in `page.tsx` - update directly for bio changes
+- Routes: `/`, `/posts`, `/posts/[slug]` (static), `/projects`, `/hire`, plus generated `/rss.xml`, `/sitemap.xml`, `/robots.txt`, `/llms.txt` and OG images
+- Canonical domain is https://tofaramususa.com (set in `lib/site.ts`); every post sets `alternates.canonical` so cross-posts point back here
+- Posts are plain Markdown (not MDX) so the same HTML feeds the page and the RSS feed
+- Global CSS styles bare `h1`, `footer` and `section` elements; use classes/divs on new pages accordingly
 - Uses Vercel Analytics - ensure environment variables are set for production deployments
 - Global styles use CSS variables extensively (defined in `globals.css`) for colors, with custom selection styling (white text on blue background)
